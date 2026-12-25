@@ -1,0 +1,176 @@
+{
+  "jobs": [
+    {
+      "description": "A3 fabrication drawing — User.1 layer",
+      "id": "2324c586-adb7-582d-b183-2174888d5cbe",
+      "settings": {
+        "all_copper_layers": false,
+        "layers_to_include_on_all_layers": [],
+        "mirror": false,
+        "black_and_white": true,
+        "negative": false,
+        "scale": 1.0,
+        "plot_drawing_sheet": false,
+        "drill_shape": "none",
+        "check_zones": true,
+        "layers": [
+          "User.1"
+        ],
+        "output_filename": "documentation",
+        "pdf_gen_mode": "all-layers-separate-files",
+        "single_document": false,
+        "front_fp_property_popups": false,
+        "back_fp_property_popups": false
+      },
+      "type": "pcb_export_pdf"
+    },
+    {
+      "description": "UV top copper 1:1, unmirrored",
+      "id": "e9a53fab-df63-572a-a607-abc519cc993f",
+      "settings": {
+        "all_copper_layers": false,
+        "layers_to_include_on_all_layers": [],
+        "mirror": false,
+        "black_and_white": true,
+        "negative": false,
+        "scale": 1.0,
+        "plot_drawing_sheet": false,
+        "drill_shape": "none",
+        "check_zones": true,
+        "layers": [
+          "F.Cu"
+        ],
+        "output_filename": "uv_artwork/top",
+        "pdf_gen_mode": "all-layers-separate-files",
+        "single_document": false,
+        "front_fp_property_popups": false,
+        "back_fp_property_popups": false
+      },
+      "type": "pcb_export_pdf"
+    },
+    {
+      "description": "UV bottom copper 1:1, unmirrored",
+      "id": "48098430-0a7d-54de-95fc-115d2448ecb6",
+      "settings": {
+        "all_copper_layers": false,
+        "layers_to_include_on_all_layers": [],
+        "mirror": false,
+        "black_and_white": true,
+        "negative": false,
+        "scale": 1.0,
+        "plot_drawing_sheet": false,
+        "drill_shape": "none",
+        "check_zones": true,
+        "layers": [
+          "B.Cu"
+        ],
+        "output_filename": "uv_artwork/bottom",
+        "pdf_gen_mode": "all-layers-separate-files",
+        "single_document": false,
+        "front_fp_property_popups": false,
+        "back_fp_property_popups": false
+      },
+      "type": "pcb_export_pdf"
+    },
+    {
+      "description": "Copper and outline Gerbers",
+      "id": "919a6796-ebc7-5f20-8bfe-dfd33d78432e",
+      "settings": {
+        "layers": [
+          "F.Cu",
+          "B.Cu",
+          "Edge.Cuts"
+        ],
+        "all_copper_layers": false,
+        "layers_to_include_on_all_layers": [],
+        "output_filename": "gerbers",
+        "plot_drawing_sheet": false,
+        "use_x2_format": true,
+        "use_protel_file_extension": false,
+        "create_gerber_job_file": false,
+        "check_zones": true,
+        "drill_shape": "none",
+        "mirror": false
+      },
+      "type": "pcb_export_gerbers"
+    },
+    {
+      "description": "Excellon drills and drill map",
+      "id": "69349672-d402-5d6b-9c65-b69c899c247c",
+      "settings": {
+        "format": "excellon",
+        "drill_origin": "abs",
+        "excellon.combine_pth_npth": false,
+        "excellon.mirror_y": false,
+        "excellon.minimal_header": false,
+        "excellon.oval_drill_route": false,
+        "generate_map": true,
+        "map_format": "pdf",
+        "units": "mm",
+        "zero_format": "decimal",
+        "output_dir": "drill"
+      },
+      "type": "pcb_export_drill"
+    },
+    {
+      "description": "PCB design rule check",
+      "id": "5dab16df-844a-5d51-a9fe-7c0fe6b2c3b3",
+      "settings": {
+        "parity": false,
+        "refill_zones": false,
+        "save_board": false,
+        "report_all_track_errors": true,
+        "output_filename": "checks/pcb-drc.rpt"
+      },
+      "type": "pcb_drc"
+    }
+  ],
+  "meta": {
+    "version": 1
+  },
+  "outputs": [
+    {
+      "description": "Single-sided UV",
+      "id": "08f81d32-2af0-54e4-bf2d-5fdaac566cde",
+      "only": [
+        "2324c586-adb7-582d-b183-2174888d5cbe",
+        "e9a53fab-df63-572a-a607-abc519cc993f",
+        "5dab16df-844a-5d51-a9fe-7c0fe6b2c3b3"
+      ],
+      "settings": {
+        "output_path": "fab/jobset/uv_simple"
+      },
+      "type": "folder"
+    },
+    {
+      "description": "Double-sided UV",
+      "id": "a4462d42-5d32-5426-9f03-f953c8c3f843",
+      "only": [
+        "2324c586-adb7-582d-b183-2174888d5cbe",
+        "e9a53fab-df63-572a-a607-abc519cc993f",
+        "48098430-0a7d-54de-95fc-115d2448ecb6",
+        "5dab16df-844a-5d51-a9fe-7c0fe6b2c3b3"
+      ],
+      "settings": {
+        "output_path": "fab/jobset/uv"
+      },
+      "type": "folder"
+    },
+    {
+      "description": "Complete fabrication",
+      "id": "28280736-0534-5a02-af9c-a84778796b64",
+      "only": [
+        "2324c586-adb7-582d-b183-2174888d5cbe",
+        "e9a53fab-df63-572a-a607-abc519cc993f",
+        "48098430-0a7d-54de-95fc-115d2448ecb6",
+        "919a6796-ebc7-5f20-8bfe-dfd33d78432e",
+        "69349672-d402-5d6b-9c65-b69c899c247c",
+        "5dab16df-844a-5d51-a9fe-7c0fe6b2c3b3"
+      ],
+      "settings": {
+        "output_path": "fab/jobset/fab"
+      },
+      "type": "folder"
+    }
+  ]
+}

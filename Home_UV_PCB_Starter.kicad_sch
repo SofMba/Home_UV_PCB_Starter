@@ -1,0 +1,1219 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "4cd5a3a6-441a-4d49-b89e-ac57047910ed")
+	(paper "A3")
+	(title_block
+		(title "Design dossier")
+		(date "${DOSSIER_DATE}")
+		(rev "${REVISION}")
+		(company "${WORKSHOP}")
+		(comment 1 "Electronic design dossier")
+	)
+	(lib_symbols)
+	(rectangle
+		(start 279 94)
+		(end 402 112)
+		(stroke
+			(width 0.25)
+			(type solid)
+			(color 211 227 244 1)
+		)
+		(fill
+			(type color)
+			(color 255 255 255 1)
+		)
+		(uuid "00337758-15b7-5104-9438-11ea92a4c0ce")
+	)
+	(rectangle
+		(start 18 159)
+		(end 139 169)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type color)
+			(color 255 255 255 1)
+		)
+		(uuid "0cd00b40-beb3-5748-b47e-86ec472c349e")
+	)
+	(rectangle
+		(start 18 109)
+		(end 139 119)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type color)
+			(color 239 243 247 1)
+		)
+		(uuid "16c2029b-fbed-54b7-be1d-eae25eed0fdf")
+	)
+	(rectangle
+		(start 18 139)
+		(end 139 149)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type color)
+			(color 255 255 255 1)
+		)
+		(uuid "1c896624-c1cc-5436-b39b-b9b2e23f0f06")
+	)
+	(rectangle
+		(start 279 157)
+		(end 281 175)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type color)
+			(color 0 117 125 1)
+		)
+		(uuid "3462a516-b72a-5907-a97a-0642985ace71")
+	)
+	(rectangle
+		(start 18 18)
+		(end 402 53)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type color)
+			(color 16 35 63 1)
+		)
+		(uuid "438e3710-10dd-5a05-adca-6d598a392499")
+	)
+	(rectangle
+		(start 279 157)
+		(end 402 175)
+		(stroke
+			(width 0.25)
+			(type solid)
+			(color 211 227 244 1)
+		)
+		(fill
+			(type color)
+			(color 239 243 247 1)
+		)
+		(uuid "586b8686-e1a8-583b-af7b-82b992079192")
+	)
+	(rectangle
+		(start 279 94)
+		(end 281 112)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type color)
+			(color 235 161 37 1)
+		)
+		(uuid "6366f766-7545-5649-83d7-c249caef4945")
+	)
+	(rectangle
+		(start 279 136)
+		(end 281 154)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type color)
+			(color 235 161 37 1)
+		)
+		(uuid "6e6047c6-739f-53ad-a1bb-10ed1cb2b748")
+	)
+	(rectangle
+		(start 279 115)
+		(end 281 133)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type color)
+			(color 0 117 125 1)
+		)
+		(uuid "7a19690a-a678-5e90-a2b0-038333a4ae3b")
+	)
+	(rectangle
+		(start 18 129)
+		(end 139 139)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type color)
+			(color 239 243 247 1)
+		)
+		(uuid "7b60c89e-58d3-5bc9-ae05-ce99865fea84")
+	)
+	(rectangle
+		(start 18 18)
+		(end 21 53)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type color)
+			(color 0 117 125 1)
+		)
+		(uuid "8578f300-f58f-5cc3-8f72-995455f5612a")
+	)
+	(rectangle
+		(start 279 178)
+		(end 402 196)
+		(stroke
+			(width 0.25)
+			(type solid)
+			(color 211 227 244 1)
+		)
+		(fill
+			(type color)
+			(color 255 255 255 1)
+		)
+		(uuid "886a841e-0deb-5902-b43e-2366431321c9")
+	)
+	(rectangle
+		(start 279 73)
+		(end 281 91)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type color)
+			(color 0 117 125 1)
+		)
+		(uuid "91d87916-bd5b-51a9-93d5-373ddbe49f8c")
+	)
+	(rectangle
+		(start 18 119)
+		(end 139 129)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type color)
+			(color 255 255 255 1)
+		)
+		(uuid "9ccc733b-1f9e-55ab-8baa-61c9941d3b10")
+	)
+	(rectangle
+		(start 18 169)
+		(end 139 179)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type color)
+			(color 239 243 247 1)
+		)
+		(uuid "adbd2f33-ac2c-5806-a44b-2872ecb191ae")
+	)
+	(rectangle
+		(start 279 136)
+		(end 402 154)
+		(stroke
+			(width 0.25)
+			(type solid)
+			(color 211 227 244 1)
+		)
+		(fill
+			(type color)
+			(color 255 255 255 1)
+		)
+		(uuid "b2b8005f-5418-5337-ac2a-2a18fbc6c2d6")
+	)
+	(rectangle
+		(start 18 51.5)
+		(end 402 53)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type color)
+			(color 235 161 37 1)
+		)
+		(uuid "bf355f1c-2e0e-50da-81cc-d83d7770beb9")
+	)
+	(rectangle
+		(start 337 23)
+		(end 395 47)
+		(stroke
+			(width 0.5)
+			(type solid)
+			(color 235 161 37 1)
+		)
+		(fill
+			(type color)
+			(color 16 35 63 1)
+		)
+		(uuid "d1347bdf-76ba-5c6a-96f1-16f86eda2236")
+	)
+	(rectangle
+		(start 279 73)
+		(end 402 91)
+		(stroke
+			(width 0.25)
+			(type solid)
+			(color 211 227 244 1)
+		)
+		(fill
+			(type color)
+			(color 239 243 247 1)
+		)
+		(uuid "d39e0a4b-f79f-524a-b043-3fa254476ae3")
+	)
+	(rectangle
+		(start 279 115)
+		(end 402 133)
+		(stroke
+			(width 0.25)
+			(type solid)
+			(color 211 227 244 1)
+		)
+		(fill
+			(type color)
+			(color 239 243 247 1)
+		)
+		(uuid "da9d5cdc-899d-5607-96b1-7740188a7ee3")
+	)
+	(rectangle
+		(start 18 239)
+		(end 268 255)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type color)
+			(color 239 243 247 1)
+		)
+		(uuid "dfeed7d0-9a1a-5eb8-a5b8-8b38ea83f568")
+	)
+	(rectangle
+		(start 18 149)
+		(end 139 159)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type color)
+			(color 239 243 247 1)
+		)
+		(uuid "ee0e8e11-5f3a-52b3-9d93-30857bee9600")
+	)
+	(rectangle
+		(start 279 178)
+		(end 281 196)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type color)
+			(color 235 161 37 1)
+		)
+		(uuid "f17baaf1-e2b5-5f26-9128-9a2f812a87fa")
+	)
+	(rectangle
+		(start 18 179)
+		(end 139 189)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type color)
+			(color 255 255 255 1)
+		)
+		(uuid "fdcfed3d-7561-5284-85b0-d070033ca892")
+	)
+	(text "03"
+		(exclude_from_sim no)
+		(at 151 132 0)
+		(effects
+			(font
+				(size 2.7 2.7)
+				(bold yes)
+				(color 0 117 125 1)
+			)
+			(justify left)
+		)
+		(uuid "08bb8478-c9a9-582b-ad27-26ca26d16c15")
+	)
+	(text "PROJECT IDENTITY"
+		(exclude_from_sim no)
+		(at 18 232 0)
+		(effects
+			(font
+				(size 2.7 2.7)
+				(bold yes)
+				(color 0 117 125 1)
+			)
+			(justify left)
+		)
+		(uuid "0b520039-76cd-591e-9ea1-37e3e1a71e0b")
+	)
+	(text "Maximum current"
+		(exclude_from_sim no)
+		(at 22 154 0)
+		(effects
+			(font
+				(size 2.05 2.05)
+				(bold yes)
+				(color 25 51 73 1)
+			)
+			(justify left)
+		)
+		(uuid "0c9efabb-b32d-56f1-992c-c8bddad0a8e4")
+	)
+	(text "CONTENTS"
+		(exclude_from_sim no)
+		(at 149 64 0)
+		(effects
+			(font
+				(size 2.7 2.7)
+				(bold yes)
+				(color 0 117 125 1)
+			)
+			(justify left)
+		)
+		(uuid "1703af97-532a-513d-a685-db1688d9c4c4")
+	)
+	(text "DELIVERABLES"
+		(exclude_from_sim no)
+		(at 279 64 0)
+		(effects
+			(font
+				(size 2.7 2.7)
+				(bold yes)
+				(color 0 117 125 1)
+			)
+			(justify left)
+		)
+		(uuid "1b5a0f24-e8ce-52d8-a310-0c2b33ce3fff")
+	)
+	(text "To be defined"
+		(exclude_from_sim no)
+		(at 83 124 0)
+		(effects
+			(font
+				(size 2.05 2.05)
+				(color 76 99 115 1)
+			)
+			(justify left)
+		)
+		(uuid "1e9bcf69-fb1e-5417-a9be-0d024f622c56")
+	)
+	(text "${REVISION}"
+		(exclude_from_sim no)
+		(at 366 39 0)
+		(effects
+			(font
+				(size 6 6)
+				(bold yes)
+				(color 255 255 255 1)
+			)
+		)
+		(uuid "1fb906ae-5771-5fd8-ac04-e11d0c7248fd")
+	)
+	(text "To be defined"
+		(exclude_from_sim no)
+		(at 83 144 0)
+		(effects
+			(font
+				(size 2.05 2.05)
+				(color 76 99 115 1)
+			)
+			(justify left)
+		)
+		(uuid "21d2fee5-4d29-5a69-969d-8f35186125bd")
+	)
+	(text "Revision and fabrication results"
+		(exclude_from_sim no)
+		(at 285 191 0)
+		(effects
+			(font
+				(size 1.8 1.8)
+				(color 76 99 115 1)
+			)
+			(justify left)
+		)
+		(uuid "24eafaac-25a7-5df9-b470-f160e40ffd1e")
+	)
+	(text "${WORKSHOP}   /   Editable project template"
+		(exclude_from_sim no)
+		(at 18 267 0)
+		(effects
+			(font
+				(size 2.1 2.1)
+				(bold yes)
+				(color 0 117 125 1)
+			)
+			(justify left)
+		)
+		(uuid "2ab2f791-baa2-5138-a145-c315cc1508ac")
+	)
+	(text "Dimensions"
+		(exclude_from_sim no)
+		(at 22 164 0)
+		(effects
+			(font
+				(size 2.05 2.05)
+				(bold yes)
+				(color 25 51 73 1)
+			)
+			(justify left)
+		)
+		(uuid "2c341620-eb0f-5592-afbb-3dc85db60d24")
+	)
+	(text "UV artwork"
+		(exclude_from_sim no)
+		(at 285 121 0)
+		(effects
+			(font
+				(size 2.25 2.25)
+				(bold yes)
+				(color 25 51 73 1)
+			)
+			(justify left)
+		)
+		(uuid "2d7be7ff-c496-5cfd-8ccf-cf71311b4b8d")
+	)
+	(text "Double-click a block to open the page."
+		(exclude_from_sim no)
+		(at 150 211 0)
+		(effects
+			(font
+				(size 1.9 1.9)
+				(color 76 99 115 1)
+			)
+			(justify left)
+		)
+		(uuid "355407e2-e0e7-576d-9c68-d8dea7482626")
+	)
+	(text "Mechanical"
+		(exclude_from_sim no)
+		(at 285 163 0)
+		(effects
+			(font
+				(size 2.25 2.25)
+				(bold yes)
+				(color 25 51 73 1)
+			)
+			(justify left)
+		)
+		(uuid "39323e10-9968-5d41-83a7-76f679312151")
+	)
+	(text "Controller"
+		(exclude_from_sim no)
+		(at 22 114 0)
+		(effects
+			(font
+				(size 2.05 2.05)
+				(bold yes)
+				(color 25 51 73 1)
+			)
+			(justify left)
+		)
+		(uuid "3ae0c70d-8d0f-5b3d-9356-2e7715dde170")
+	)
+	(text "To be defined"
+		(exclude_from_sim no)
+		(at 83 114 0)
+		(effects
+			(font
+				(size 2.05 2.05)
+				(color 76 99 115 1)
+			)
+			(justify left)
+		)
+		(uuid "3ecc172d-c66f-56e9-8caa-cdaf3a3c36b2")
+	)
+	(text "Fabrication"
+		(exclude_from_sim no)
+		(at 285 100 0)
+		(effects
+			(font
+				(size 2.25 2.25)
+				(bold yes)
+				(color 25 51 73 1)
+			)
+			(justify left)
+		)
+		(uuid "41bf124c-a019-5d4f-ac45-f82f0f10245b")
+	)
+	(text "Communication"
+		(exclude_from_sim no)
+		(at 22 124 0)
+		(effects
+			(font
+				(size 2.05 2.05)
+				(bold yes)
+				(color 25 51 73 1)
+			)
+			(justify left)
+		)
+		(uuid "4f9b278b-f66d-5637-8e88-413cf1e4ebbd")
+	)
+	(text "${PROJECT_NAME}"
+		(exclude_from_sim no)
+		(at 26 36 0)
+		(effects
+			(font
+				(size 5.4 5.4)
+				(bold yes)
+				(color 255 255 255 1)
+			)
+			(justify left)
+		)
+		(uuid "4fd2a58c-1217-52ae-a495-0702a6800b37")
+	)
+	(text "${WORKSHOP}  /  ELECTRONIC DESIGN     •     01"
+		(exclude_from_sim no)
+		(at 26 25 0)
+		(effects
+			(font
+				(size 2.15 2.15)
+				(bold yes)
+				(color 235 161 37 1)
+			)
+			(justify left)
+		)
+		(uuid "573926c0-6f9b-553b-9eb5-b30e66cbdfdb")
+	)
+	(text "Schematic PDF, ERC and DRC checks"
+		(exclude_from_sim no)
+		(at 285 86 0)
+		(effects
+			(font
+				(size 1.8 1.8)
+				(color 76 99 115 1)
+			)
+			(justify left)
+		)
+		(uuid "64114465-e180-5cba-9d81-4e8e4adfa2ec")
+	)
+	(text "Power supply"
+		(exclude_from_sim no)
+		(at 22 134 0)
+		(effects
+			(font
+				(size 2.05 2.05)
+				(bold yes)
+				(color 25 51 73 1)
+			)
+			(justify left)
+		)
+		(uuid "6458bbe2-99fb-5276-a816-d27574a91ae6")
+	)
+	(text "1 or 2"
+		(exclude_from_sim no)
+		(at 83 174 0)
+		(effects
+			(font
+				(size 2.05 2.05)
+				(color 76 99 115 1)
+			)
+			(justify left)
+		)
+		(uuid "6bf15c5e-59b1-5603-b2f0-54a77687699c")
+	)
+	(text "to be completed for each project."
+		(exclude_from_sim no)
+		(at 20 82 0)
+		(effects
+			(font
+				(size 2.2 2.2)
+				(color 76 99 115 1)
+			)
+			(justify left)
+		)
+		(uuid "7467c24f-7a73-536a-8594-029e626b1095")
+	)
+	(text "Wiring area and notes"
+		(exclude_from_sim no)
+		(at 164 147 0)
+		(effects
+			(font
+				(size 1.95 1.95)
+				(color 76 99 115 1)
+			)
+			(justify left)
+		)
+		(uuid "7662a60f-2028-5a74-8fcb-690a527d39f6")
+	)
+	(text "Bill of materials and placement plan"
+		(exclude_from_sim no)
+		(at 285 149 0)
+		(effects
+			(font
+				(size 1.8 1.8)
+				(color 76 99 115 1)
+			)
+			(justify left)
+		)
+		(uuid "76944ecb-b993-58cb-8526-ceafa519c6e3")
+	)
+	(text "Gerbers and drill files"
+		(exclude_from_sim no)
+		(at 285 107 0)
+		(effects
+			(font
+				(size 1.8 1.8)
+				(color 76 99 115 1)
+			)
+			(justify left)
+		)
+		(uuid "79138f8d-3f03-563b-9edb-2cd0b7561ff8")
+	)
+	(text "Assembly"
+		(exclude_from_sim no)
+		(at 285 142 0)
+		(effects
+			(font
+				(size 2.25 2.25)
+				(bold yes)
+				(color 25 51 73 1)
+			)
+			(justify left)
+		)
+		(uuid "7c89ea0e-8c06-5ee9-ba34-a500d0cfb47f")
+	)
+	(text "DESCRIPTION"
+		(exclude_from_sim no)
+		(at 18 64 0)
+		(effects
+			(font
+				(size 2.7 2.7)
+				(bold yes)
+				(color 0 117 125 1)
+			)
+			(justify left)
+		)
+		(uuid "7c913aac-e195-51d7-ab15-836ebb50fd78")
+	)
+	(text "Functional view and interfaces"
+		(exclude_from_sim no)
+		(at 164 109 0)
+		(effects
+			(font
+				(size 1.95 1.95)
+				(color 76 99 115 1)
+			)
+			(justify left)
+		)
+		(uuid "80a7c95b-481a-5204-b6b3-7091d01ab11c")
+	)
+	(text "Date : ${DOSSIER_DATE}"
+		(exclude_from_sim no)
+		(at 182 244 0)
+		(effects
+			(font
+				(size 2.05 2.05)
+				(bold yes)
+				(color 25 51 73 1)
+			)
+			(justify left)
+		)
+		(uuid "82a047fe-efdd-5d47-8c06-95a16ad0dd8d")
+	)
+	(text "PDF at scale with orientation checked"
+		(exclude_from_sim no)
+		(at 285 128 0)
+		(effects
+			(font
+				(size 1.8 1.8)
+				(color 76 99 115 1)
+			)
+			(justify left)
+		)
+		(uuid "8541e1ba-2eea-53b3-84e0-76e7877c456e")
+	)
+	(text "Copper sides"
+		(exclude_from_sim no)
+		(at 22 174 0)
+		(effects
+			(font
+				(size 2.05 2.05)
+				(bold yes)
+				(color 25 51 73 1)
+			)
+			(justify left)
+		)
+		(uuid "87bb15ab-8f06-5640-9d17-58ff62629e8d")
+	)
+	(text "Revisions and changes"
+		(exclude_from_sim no)
+		(at 164 185 0)
+		(effects
+			(font
+				(size 1.95 1.95)
+				(color 76 99 115 1)
+			)
+			(justify left)
+		)
+		(uuid "8b850067-6aba-593a-b6c3-f87004a7cdfb")
+	)
+	(text "${BOARD_NAME}  /  Define function, use and target"
+		(exclude_from_sim no)
+		(at 26 46 0)
+		(effects
+			(font
+				(size 2.15 2.15)
+				(color 255 255 255 1)
+			)
+			(justify left)
+		)
+		(uuid "9605c9e7-3977-5b51-b8d3-3f81ff436152")
+	)
+	(text "Voltages"
+		(exclude_from_sim no)
+		(at 22 144 0)
+		(effects
+			(font
+				(size 2.05 2.05)
+				(bold yes)
+				(color 25 51 73 1)
+			)
+			(justify left)
+		)
+		(uuid "96ea2489-5e1c-5723-9ae1-d360d244d50e")
+	)
+	(text "* Starting value to confirm with the PCB."
+		(exclude_from_sim no)
+		(at 20 194 0)
+		(effects
+			(font
+				(size 1.75 1.75)
+				(color 76 99 115 1)
+			)
+			(justify left)
+		)
+		(uuid "989bc77d-6f7c-5376-b4c1-541349bc36aa")
+	)
+	(text "Designer : ${DESIGNER}"
+		(exclude_from_sim no)
+		(at 22 244 0)
+		(effects
+			(font
+				(size 2.05 2.05)
+				(bold yes)
+				(color 25 51 73 1)
+			)
+			(justify left)
+		)
+		(uuid "9ac31721-0f3f-5ec6-80b7-751136717ed3")
+	)
+	(text "Status : ${DOSSIER_STATUS}"
+		(exclude_from_sim no)
+		(at 22 250 0)
+		(effects
+			(font
+				(size 1.9 1.9)
+				(color 76 99 115 1)
+			)
+			(justify left)
+		)
+		(uuid "9b5e56d8-4835-5fb1-8e9a-1a137b318d7f")
+	)
+	(text "02"
+		(exclude_from_sim no)
+		(at 151 94 0)
+		(effects
+			(font
+				(size 2.7 2.7)
+				(bold yes)
+				(color 0 117 125 1)
+			)
+			(justify left)
+		)
+		(uuid "a73aada1-7498-5bb9-b8be-7cd7db27c1de")
+	)
+	(text "To be defined"
+		(exclude_from_sim no)
+		(at 83 164 0)
+		(effects
+			(font
+				(size 2.05 2.05)
+				(color 76 99 115 1)
+			)
+			(justify left)
+		)
+		(uuid "b5691142-0cfe-5770-8bc9-4d33f1e9307e")
+	)
+	(text "Documentation"
+		(exclude_from_sim no)
+		(at 285 79 0)
+		(effects
+			(font
+				(size 2.25 2.25)
+				(bold yes)
+				(color 25 51 73 1)
+			)
+			(justify left)
+		)
+		(uuid "b695bb1c-ffe7-5c0c-be83-0b82711daad4")
+	)
+	(text "Final dossier"
+		(exclude_from_sim no)
+		(at 285 184 0)
+		(effects
+			(font
+				(size 2.25 2.25)
+				(bold yes)
+				(color 25 51 73 1)
+			)
+			(justify left)
+		)
+		(uuid "b713254d-ac05-5d53-bbee-3ef5a31693c1")
+	)
+	(text "04"
+		(exclude_from_sim no)
+		(at 151 170 0)
+		(effects
+			(font
+				(size 2.7 2.7)
+				(bold yes)
+				(color 0 117 125 1)
+			)
+			(justify left)
+		)
+		(uuid "be1e3edc-4ad2-5bef-b269-b2de67b9bd2e")
+	)
+	(text "1.6 mm*"
+		(exclude_from_sim no)
+		(at 83 184 0)
+		(effects
+			(font
+				(size 2.05 2.05)
+				(color 76 99 115 1)
+			)
+			(justify left)
+		)
+		(uuid "c11e019b-5a10-51a9-965b-8292e6a63de5")
+	)
+	(text "Thickness"
+		(exclude_from_sim no)
+		(at 22 184 0)
+		(effects
+			(font
+				(size 2.05 2.05)
+				(bold yes)
+				(color 25 51 73 1)
+			)
+			(justify left)
+		)
+		(uuid "d0ec80d1-42ca-5523-8f03-26c14e7f4002")
+	)
+	(text "To be defined"
+		(exclude_from_sim no)
+		(at 83 134 0)
+		(effects
+			(font
+				(size 2.05 2.05)
+				(color 76 99 115 1)
+			)
+			(justify left)
+		)
+		(uuid "d3d462f3-e2fd-578b-85f9-0b26e6ffd3d3")
+	)
+	(text "To be defined"
+		(exclude_from_sim no)
+		(at 83 154 0)
+		(effects
+			(font
+				(size 2.05 2.05)
+				(color 76 99 115 1)
+			)
+			(justify left)
+		)
+		(uuid "d7de6079-6669-5ebb-bb81-3f549e941606")
+	)
+	(text "REVISION"
+		(exclude_from_sim no)
+		(at 366 28 0)
+		(effects
+			(font
+				(size 1.8 1.8)
+				(bold yes)
+				(color 235 161 37 1)
+			)
+		)
+		(uuid "e5169da4-3300-57ad-b10f-f60676cba253")
+	)
+	(text "Board purpose and context of use"
+		(exclude_from_sim no)
+		(at 20 76 0)
+		(effects
+			(font
+				(size 2.2 2.2)
+				(color 25 51 73 1)
+			)
+			(justify left)
+		)
+		(uuid "e590b299-b474-57ea-9b8c-ddb811d99c9c")
+	)
+	(text "SPECIFICATIONS"
+		(exclude_from_sim no)
+		(at 18 100 0)
+		(effects
+			(font
+				(size 2.7 2.7)
+				(bold yes)
+				(color 0 117 125 1)
+			)
+			(justify left)
+		)
+		(uuid "ef39c416-21b9-5e14-a8f5-818d72405cb6")
+	)
+	(text "Dimensions and 3D files if useful"
+		(exclude_from_sim no)
+		(at 285 170 0)
+		(effects
+			(font
+				(size 1.8 1.8)
+				(color 76 99 115 1)
+			)
+			(justify left)
+		)
+		(uuid "f6431970-7a9f-5b6e-b355-debfb8841ca0")
+	)
+	(text "Client : ${CLIENT}"
+		(exclude_from_sim no)
+		(at 104 244 0)
+		(effects
+			(font
+				(size 2.05 2.05)
+				(bold yes)
+				(color 25 51 73 1)
+			)
+			(justify left)
+		)
+		(uuid "f74175da-6f62-5a73-b8cb-78189dff5109")
+	)
+	(polyline
+		(pts
+			(xy 279 67.2) (xy 402 67.2)
+		)
+		(stroke
+			(width 0.65)
+			(type solid)
+			(color 235 161 37 1)
+		)
+		(uuid "0ccebba3-24ab-5661-bc28-e332f7147424")
+	)
+	(polyline
+		(pts
+			(xy 18 235.2) (xy 268 235.2)
+		)
+		(stroke
+			(width 0.65)
+			(type solid)
+			(color 235 161 37 1)
+		)
+		(uuid "31389d68-b82b-52d6-886d-43ed70e5cc8f")
+	)
+	(polyline
+		(pts
+			(xy 149 67.2) (xy 268 67.2)
+		)
+		(stroke
+			(width 0.65)
+			(type solid)
+			(color 235 161 37 1)
+		)
+		(uuid "590f5daf-6928-5c57-81f8-5fe9e88c9270")
+	)
+	(polyline
+		(pts
+			(xy 18 67.2) (xy 139 67.2)
+		)
+		(stroke
+			(width 0.65)
+			(type solid)
+			(color 235 161 37 1)
+		)
+		(uuid "592d1030-b3c6-5edf-943f-efca2ab4ba67")
+	)
+	(polyline
+		(pts
+			(xy 18 103.2) (xy 139 103.2)
+		)
+		(stroke
+			(width 0.65)
+			(type solid)
+			(color 235 161 37 1)
+		)
+		(uuid "dd089fd0-c09a-51eb-ba8c-3b87973e3195")
+	)
+	(sheet
+		(at 163 124)
+		(size 105 16)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.4)
+			(type solid)
+			(color 235 161 37 1)
+		)
+		(fill
+			(color 252 235 198 1)
+		)
+		(uuid "22083086-cb6b-5d14-9f0e-462f9d54a8bd")
+		(property "Sheetname" "MAIN_SCHEMATIC"
+			(at 167 132 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 2.6 2.6)
+					(bold yes)
+					(color 25 51 73 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Sheetfile" "MAIN_SCHEMATIC.kicad_sch"
+			(at 163 141 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Home_UV_PCB_Starter"
+				(path "/4cd5a3a6-441a-4d49-b89e-ac57047910ed"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 163 86)
+		(size 105 16)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.4)
+			(type solid)
+			(color 0 117 125 1)
+		)
+		(fill
+			(color 228 241 242 1)
+		)
+		(uuid "784ef843-2343-5dce-ba55-512d6a41d644")
+		(property "Sheetname" "ARCHITECTURE"
+			(at 167 94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 2.6 2.6)
+					(bold yes)
+					(color 25 51 73 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Sheetfile" "ARCHITECTURE.kicad_sch"
+			(at 163 103 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Home_UV_PCB_Starter"
+				(path "/4cd5a3a6-441a-4d49-b89e-ac57047910ed"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 163 162)
+		(size 105 16)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.4)
+			(type solid)
+			(color 0 117 125 1)
+		)
+		(fill
+			(color 218 239 228 1)
+		)
+		(uuid "c6cbde4c-41f2-5127-b58d-464d545555d4")
+		(property "Sheetname" "REVISION_HISTORY"
+			(at 167 170 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 2.6 2.6)
+					(bold yes)
+					(color 25 51 73 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Sheetfile" "REVISION_HISTORY.kicad_sch"
+			(at 163 179 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Home_UV_PCB_Starter"
+				(path "/4cd5a3a6-441a-4d49-b89e-ac57047910ed"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)

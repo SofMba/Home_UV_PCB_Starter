@@ -1,0 +1,920 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "b35c2aff-eb9b-577f-9db8-671aab98b480")
+	(paper "A3")
+	(title_block
+		(title "Main schematic")
+		(date "${DOSSIER_DATE}")
+		(rev "${REVISION}")
+		(company "${WORKSHOP}")
+		(comment 1 "Electronic design dossier")
+	)
+	(lib_symbols)
+	(rectangle
+		(start 305 98)
+		(end 402 106)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type color)
+			(color 239 243 247 1)
+		)
+		(uuid "1aa5bd5f-b3c7-5fe8-9623-8eff9e4d61a7")
+	)
+	(rectangle
+		(start 305 137)
+		(end 402 145)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type color)
+			(color 239 243 247 1)
+		)
+		(uuid "1cd76dd0-c614-5ce7-ae98-7de0526ca140")
+	)
+	(rectangle
+		(start 156 230)
+		(end 157.8 252)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type color)
+			(color 0 117 125 1)
+		)
+		(uuid "25ef8ad4-278a-5322-9563-538525b2b8cb")
+	)
+	(rectangle
+		(start 305 176)
+		(end 402 184)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type color)
+			(color 239 243 247 1)
+		)
+		(uuid "36996232-a378-5546-9677-6842c627baca")
+	)
+	(rectangle
+		(start 18 230)
+		(end 84 252)
+		(stroke
+			(width 0.35)
+			(type solid)
+			(color 0 117 125 1)
+		)
+		(fill
+			(type color)
+			(color 239 243 247 1)
+		)
+		(uuid "4a444506-8d29-57cf-b304-acdad51627f7")
+	)
+	(rectangle
+		(start 305 192)
+		(end 402 200)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type color)
+			(color 239 243 247 1)
+		)
+		(uuid "526df3bf-79b8-584a-b919-8200a2c2f50d")
+	)
+	(rectangle
+		(start 156 230)
+		(end 222 252)
+		(stroke
+			(width 0.35)
+			(type solid)
+			(color 0 117 125 1)
+		)
+		(fill
+			(type color)
+			(color 239 243 247 1)
+		)
+		(uuid "5adc99b6-2b3e-5d2a-a016-6ca448831042")
+	)
+	(rectangle
+		(start 18 230)
+		(end 19.8 252)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type color)
+			(color 0 117 125 1)
+		)
+		(uuid "6f504832-83b1-5f9f-8469-2a7146c4ec1a")
+	)
+	(rectangle
+		(start 18 18)
+		(end 21 53)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type color)
+			(color 0 117 125 1)
+		)
+		(uuid "942a473c-7254-5e83-af9d-fa8aa9b75b08")
+	)
+	(rectangle
+		(start 18 18)
+		(end 402 53)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type color)
+			(color 16 35 63 1)
+		)
+		(uuid "9f072e2e-f698-592d-8231-b3a767cb7981")
+	)
+	(rectangle
+		(start 305 153)
+		(end 402 161)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type color)
+			(color 239 243 247 1)
+		)
+		(uuid "a5f4956f-b043-5b27-96dc-ac88255a5725")
+	)
+	(rectangle
+		(start 18 71)
+		(end 293 214)
+		(stroke
+			(width 0.35)
+			(type solid)
+			(color 211 227 244 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "b5e2d4b1-426e-5507-9df0-0a9bfa7105a0")
+	)
+	(rectangle
+		(start 305 184)
+		(end 402 192)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type color)
+			(color 255 255 255 1)
+		)
+		(uuid "bc2977b3-2572-5054-9932-2cb0f5cbd2e8")
+	)
+	(rectangle
+		(start 87 230)
+		(end 153 252)
+		(stroke
+			(width 0.35)
+			(type solid)
+			(color 0 117 125 1)
+		)
+		(fill
+			(type color)
+			(color 239 243 247 1)
+		)
+		(uuid "d49f4b06-7e31-597e-a642-5775cda498b3")
+	)
+	(rectangle
+		(start 305 106)
+		(end 402 114)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type color)
+			(color 255 255 255 1)
+		)
+		(uuid "e192e1bc-50ba-5353-af6e-e971dc111d2b")
+	)
+	(rectangle
+		(start 305 114)
+		(end 402 122)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type color)
+			(color 239 243 247 1)
+		)
+		(uuid "e4e4d2ec-3eae-556a-a083-ebd1005ca623")
+	)
+	(rectangle
+		(start 87 230)
+		(end 88.8 252)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type color)
+			(color 0 117 125 1)
+		)
+		(uuid "e6cdc6da-d2b8-54ed-a102-6b69ba14a6f7")
+	)
+	(rectangle
+		(start 225 230)
+		(end 226.8 252)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type color)
+			(color 0 117 125 1)
+		)
+		(uuid "ec6aaaf4-d531-570f-9b52-6a779201f684")
+	)
+	(rectangle
+		(start 18 51.5)
+		(end 402 53)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type color)
+			(color 235 161 37 1)
+		)
+		(uuid "eed50829-6363-5889-8760-42a665ebc5d4")
+	)
+	(rectangle
+		(start 225 230)
+		(end 291 252)
+		(stroke
+			(width 0.35)
+			(type solid)
+			(color 0 117 125 1)
+		)
+		(fill
+			(type color)
+			(color 239 243 247 1)
+		)
+		(uuid "f922bea4-1622-56d1-a24a-e29ae1386669")
+	)
+	(rectangle
+		(start 305 145)
+		(end 402 153)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type color)
+			(color 255 255 255 1)
+		)
+		(uuid "fc9221f1-f7f7-5fb3-96b2-912d21462f7b")
+	)
+	(text "Decoupling, protection"
+		(exclude_from_sim no)
+		(at 92 245.84 0)
+		(effects
+			(font
+				(size 1.85 1.85)
+				(color 76 99 115 1)
+			)
+			(justify left)
+		)
+		(uuid "039b822f-2b2d-5830-a432-49615c646368")
+	)
+	(text "To be filled in"
+		(exclude_from_sim no)
+		(at 350 102 0)
+		(effects
+			(font
+				(size 1.8 1.8)
+				(color 76 99 115 1)
+			)
+			(justify left)
+		)
+		(uuid "099580bc-9115-514e-a429-d66f152a1cd7")
+	)
+	(text "WIRING AREA"
+		(exclude_from_sim no)
+		(at 18 64 0)
+		(effects
+			(font
+				(size 2.7 2.7)
+				(bold yes)
+				(color 0 117 125 1)
+			)
+			(justify left)
+		)
+		(uuid "0be9398a-d23c-571a-b17c-b99e514e803e")
+	)
+	(text "Measurements and access"
+		(exclude_from_sim no)
+		(at 161 245.84 0)
+		(effects
+			(font
+				(size 1.85 1.85)
+				(color 76 99 115 1)
+			)
+			(justify left)
+		)
+		(uuid "0dc4b8b1-c00c-5d21-b233-86d910a67212")
+	)
+	(text "Logic rail"
+		(exclude_from_sim no)
+		(at 308 149 0)
+		(effects
+			(font
+				(size 1.85 1.85)
+				(bold yes)
+				(color 25 51 73 1)
+			)
+			(justify left)
+		)
+		(uuid "17a1f527-8a62-5cd1-9896-fd606b6b235a")
+	)
+	(text "POWER RAILS"
+		(exclude_from_sim no)
+		(at 305 130 0)
+		(effects
+			(font
+				(size 2.7 2.7)
+				(bold yes)
+				(color 0 117 125 1)
+			)
+			(justify left)
+		)
+		(uuid "1bee56f5-03b0-537b-9f43-4e2b2fb046e1")
+	)
+	(text "UV FABRICATION"
+		(exclude_from_sim no)
+		(at 305 216 0)
+		(effects
+			(font
+				(size 2.7 2.7)
+				(bold yes)
+				(color 0 117 125 1)
+			)
+			(justify left)
+		)
+		(uuid "2184af3e-51c9-57bf-b393-e37a3c7f7eeb")
+	)
+	(text "Date : ${DOSSIER_DATE}"
+		(exclude_from_sim no)
+		(at 307 80 0)
+		(effects
+			(font
+				(size 1.9 1.9)
+				(color 76 99 115 1)
+			)
+			(justify left)
+		)
+		(uuid "23ccf52c-1b84-5b3b-bfcb-86c2d92ea372")
+	)
+	(text "Input"
+		(exclude_from_sim no)
+		(at 308 141 0)
+		(effects
+			(font
+				(size 1.85 1.85)
+				(bold yes)
+				(color 25 51 73 1)
+			)
+			(justify left)
+		)
+		(uuid "27d72bfe-6a76-5289-b3c5-1547daad9fdb")
+	)
+	(text "Mechanical constraints"
+		(exclude_from_sim no)
+		(at 230 245.84 0)
+		(effects
+			(font
+				(size 1.85 1.85)
+				(color 76 99 115 1)
+			)
+			(justify left)
+		)
+		(uuid "36093d97-a76e-51e8-aa80-4c6c2959fbdd")
+	)
+	(text "To be defined"
+		(exclude_from_sim no)
+		(at 354 149 0)
+		(effects
+			(font
+				(size 1.8 1.8)
+				(color 76 99 115 1)
+			)
+			(justify left)
+		)
+		(uuid "3cd9ced3-418a-55aa-a7c0-b76b0d547989")
+	)
+	(text "0 V"
+		(exclude_from_sim no)
+		(at 354 157 0)
+		(effects
+			(font
+				(size 1.8 1.8)
+				(color 76 99 115 1)
+			)
+			(justify left)
+		)
+		(uuid "3f6ada2c-deef-52bf-b808-c40227d189a0")
+	)
+	(text "BILL OF MATERIALS"
+		(exclude_from_sim no)
+		(at 305 91 0)
+		(effects
+			(font
+				(size 2.7 2.7)
+				(bold yes)
+				(color 0 117 125 1)
+			)
+			(justify left)
+		)
+		(uuid "49570cb6-6fa4-52cc-b012-320239ad8bdd")
+	)
+	(text "References"
+		(exclude_from_sim no)
+		(at 308 102 0)
+		(effects
+			(font
+				(size 1.85 1.85)
+				(bold yes)
+				(color 25 51 73 1)
+			)
+			(justify left)
+		)
+		(uuid "524fb5e1-40ea-501d-8e4e-9e1e555dd8e6")
+	)
+	(text "1.00 / 0.50 mm"
+		(exclude_from_sim no)
+		(at 350 196 0)
+		(effects
+			(font
+				(size 1.75 1.75)
+				(color 76 99 115 1)
+			)
+			(justify left)
+		)
+		(uuid "550ec960-5fbd-5276-916d-5f995d48b2ec")
+	)
+	(text "Quantity"
+		(exclude_from_sim no)
+		(at 308 110 0)
+		(effects
+			(font
+				(size 1.85 1.85)
+				(bold yes)
+				(color 25 51 73 1)
+			)
+			(justify left)
+		)
+		(uuid "55f05154-cd60-54cd-b0ad-924cd7f233f3")
+	)
+	(text "Test points"
+		(exclude_from_sim no)
+		(at 161 237.92 0)
+		(effects
+			(font
+				(size 2.35 2.35)
+				(bold yes)
+				(color 25 51 73 1)
+			)
+			(justify left)
+		)
+		(uuid "5acd7f47-7334-5419-82fe-ed0aea4e306c")
+	)
+	(text "Class values are guidelines. Check the project settings after making changes."
+		(exclude_from_sim no)
+		(at 18 267 0)
+		(effects
+			(font
+				(size 2 2)
+				(color 76 99 115 1)
+			)
+			(justify left)
+		)
+		(uuid "62729404-898c-5eb6-87e6-69bf6d0332ec")
+	)
+	(text "Signal"
+		(exclude_from_sim no)
+		(at 308 188 0)
+		(effects
+			(font
+				(size 1.85 1.85)
+				(bold yes)
+				(color 25 51 73 1)
+			)
+			(justify left)
+		)
+		(uuid "6579712f-13ae-516c-ac31-893b5b0c9436")
+	)
+	(text "Workshop stock"
+		(exclude_from_sim no)
+		(at 308 118 0)
+		(effects
+			(font
+				(size 1.85 1.85)
+				(bold yes)
+				(color 25 51 73 1)
+			)
+			(justify left)
+		)
+		(uuid "71d32d01-7876-52f6-b60d-dd76f55c1210")
+	)
+	(text "Electrical wiring  /  Place project symbols and connections here"
+		(exclude_from_sim no)
+		(at 26 46 0)
+		(effects
+			(font
+				(size 2.15 2.15)
+				(color 255 255 255 1)
+			)
+			(justify left)
+		)
+		(uuid "800337a6-a02b-51ea-84d3-3a9712a85159")
+	)
+	(text "To be checked"
+		(exclude_from_sim no)
+		(at 350 118 0)
+		(effects
+			(font
+				(size 1.8 1.8)
+				(color 76 99 115 1)
+			)
+			(justify left)
+		)
+		(uuid "85b86a1d-a81a-5530-afa8-b9c78e5218a7")
+	)
+	(text "0.50 / 0.50 mm"
+		(exclude_from_sim no)
+		(at 350 180 0)
+		(effects
+			(font
+				(size 1.75 1.75)
+				(color 76 99 115 1)
+			)
+			(justify left)
+		)
+		(uuid "88e1206b-a857-580a-8a4a-d7273b26c1d1")
+	)
+	(text "Resist : to be identified"
+		(exclude_from_sim no)
+		(at 307 225 0)
+		(effects
+			(font
+				(size 1.9 1.9)
+				(color 25 51 73 1)
+			)
+			(justify left)
+		)
+		(uuid "8e49c7f8-e33e-53fd-beea-4436628ff3f6")
+	)
+	(text "Faces : 1 or 2"
+		(exclude_from_sim no)
+		(at 307 231 0)
+		(effects
+			(font
+				(size 1.9 1.9)
+				(color 25 51 73 1)
+			)
+			(justify left)
+		)
+		(uuid "90924173-72ed-5791-b891-423cc8795541")
+	)
+	(text "Placement"
+		(exclude_from_sim no)
+		(at 230 237.92 0)
+		(effects
+			(font
+				(size 2.35 2.35)
+				(bold yes)
+				(color 25 51 73 1)
+			)
+			(justify left)
+		)
+		(uuid "96da00bd-6ce8-564a-8d8e-299d5f4f19af")
+	)
+	(text "Via : soldered wire if unplated"
+		(exclude_from_sim no)
+		(at 307 237 0)
+		(effects
+			(font
+				(size 1.7 1.7)
+				(color 76 99 115 1)
+			)
+			(justify left)
+		)
+		(uuid "aaca80bd-0109-5a1d-b777-cb1891bb7a42")
+	)
+	(text "Validate settings with a test coupon."
+		(exclude_from_sim no)
+		(at 307 243 0)
+		(effects
+			(font
+				(size 1.7 1.7)
+				(color 76 99 115 1)
+			)
+			(justify left)
+		)
+		(uuid "bc524c9f-3596-56fc-8ab8-16116706f929")
+	)
+	(text "Status : ${DOSSIER_STATUS}"
+		(exclude_from_sim no)
+		(at 307 74 0)
+		(effects
+			(font
+				(size 2.1 2.1)
+				(bold yes)
+				(color 25 51 73 1)
+			)
+			(justify left)
+		)
+		(uuid "bf15387f-d864-5873-b825-75a6f8509b47")
+	)
+	(text "Architecture"
+		(exclude_from_sim no)
+		(at 23 237.92 0)
+		(effects
+			(font
+				(size 2.35 2.35)
+				(bold yes)
+				(color 25 51 73 1)
+			)
+			(justify left)
+		)
+		(uuid "bfbf41ea-e2ff-5cb3-b2dc-cea8a016179e")
+	)
+	(text "To be defined"
+		(exclude_from_sim no)
+		(at 354 141 0)
+		(effects
+			(font
+				(size 1.8 1.8)
+				(color 76 99 115 1)
+			)
+			(justify left)
+		)
+		(uuid "cc40d11f-d01f-5d0f-bdfa-d0f0df0595ff")
+	)
+	(text "Default"
+		(exclude_from_sim no)
+		(at 308 180 0)
+		(effects
+			(font
+				(size 1.85 1.85)
+				(bold yes)
+				(color 25 51 73 1)
+			)
+			(justify left)
+		)
+		(uuid "cce13978-7c3b-5262-a513-dcdc89e6e823")
+	)
+	(text "Power"
+		(exclude_from_sim no)
+		(at 308 196 0)
+		(effects
+			(font
+				(size 1.85 1.85)
+				(bold yes)
+				(color 25 51 73 1)
+			)
+			(justify left)
+		)
+		(uuid "d4b04543-febd-53af-9d13-24a257a98647")
+	)
+	(text "GND"
+		(exclude_from_sim no)
+		(at 308 157 0)
+		(effects
+			(font
+				(size 1.85 1.85)
+				(bold yes)
+				(color 25 51 73 1)
+			)
+			(justify left)
+		)
+		(uuid "db3faec2-4cbd-58f4-a0da-418a25093525")
+	)
+	(text "${WORKSHOP}  /  ELECTRONIC DESIGN     •     03"
+		(exclude_from_sim no)
+		(at 26 25 0)
+		(effects
+			(font
+				(size 2.15 2.15)
+				(bold yes)
+				(color 235 161 37 1)
+			)
+			(justify left)
+		)
+		(uuid "e13cfd49-6d52-5645-af6e-233504f9fcb4")
+	)
+	(text "0.50 / 0.50 mm"
+		(exclude_from_sim no)
+		(at 350 188 0)
+		(effects
+			(font
+				(size 1.75 1.75)
+				(color 76 99 115 1)
+			)
+			(justify left)
+		)
+		(uuid "e1fa8d74-9b68-57a8-8c69-eaedc2e39412")
+	)
+	(text "Main schematic"
+		(exclude_from_sim no)
+		(at 26 36 0)
+		(effects
+			(font
+				(size 5.4 5.4)
+				(bold yes)
+				(color 255 255 255 1)
+			)
+			(justify left)
+		)
+		(uuid "e26d5122-9683-5f74-a48b-325b2cf35005")
+	)
+	(text "Starting width / clearance"
+		(exclude_from_sim no)
+		(at 307 204 0)
+		(effects
+			(font
+				(size 1.7 1.7)
+				(color 76 99 115 1)
+			)
+			(justify left)
+		)
+		(uuid "e862d27e-e327-53b0-b024-11b150d6b6e7")
+	)
+	(text "NOTES"
+		(exclude_from_sim no)
+		(at 305 64 0)
+		(effects
+			(font
+				(size 2.7 2.7)
+				(bold yes)
+				(color 0 117 125 1)
+			)
+			(justify left)
+		)
+		(uuid "f1d8d9fc-90f5-5fea-a253-fc02daace391")
+	)
+	(text "NET CLASSES"
+		(exclude_from_sim no)
+		(at 305 169 0)
+		(effects
+			(font
+				(size 2.7 2.7)
+				(bold yes)
+				(color 0 117 125 1)
+			)
+			(justify left)
+		)
+		(uuid "f2d15ac7-66d3-5394-b12d-88c8ba0c58e3")
+	)
+	(text "DESIGN NOTES"
+		(exclude_from_sim no)
+		(at 18 223 0)
+		(effects
+			(font
+				(size 2.7 2.7)
+				(bold yes)
+				(color 0 117 125 1)
+			)
+			(justify left)
+		)
+		(uuid "f4f3c038-17b3-50ff-967e-4a59073a94bd")
+	)
+	(text "Power supply"
+		(exclude_from_sim no)
+		(at 92 237.92 0)
+		(effects
+			(font
+				(size 2.35 2.35)
+				(bold yes)
+				(color 25 51 73 1)
+			)
+			(justify left)
+		)
+		(uuid "f7b031be-9d5a-5ffd-b59c-3b2a6dfed0bf")
+	)
+	(text "To be filled in"
+		(exclude_from_sim no)
+		(at 350 110 0)
+		(effects
+			(font
+				(size 1.8 1.8)
+				(color 76 99 115 1)
+			)
+			(justify left)
+		)
+		(uuid "f802aff0-987b-54bb-b947-2dd93e67af40")
+	)
+	(text "References et interfaces"
+		(exclude_from_sim no)
+		(at 23 245.84 0)
+		(effects
+			(font
+				(size 1.85 1.85)
+				(color 76 99 115 1)
+			)
+			(justify left)
+		)
+		(uuid "fef65890-a110-5323-94a6-79bc0d0d7aef")
+	)
+	(polyline
+		(pts
+			(xy 305 219.2) (xy 402 219.2)
+		)
+		(stroke
+			(width 0.65)
+			(type solid)
+			(color 235 161 37 1)
+		)
+		(uuid "217fa300-2c4d-5bb7-899e-5c1a1582e1cf")
+	)
+	(polyline
+		(pts
+			(xy 18 67.2) (xy 293 67.2)
+		)
+		(stroke
+			(width 0.65)
+			(type solid)
+			(color 235 161 37 1)
+		)
+		(uuid "54d94583-6a5c-5e79-8bb3-4c070b60b3ad")
+	)
+	(polyline
+		(pts
+			(xy 305 94.2) (xy 402 94.2)
+		)
+		(stroke
+			(width 0.65)
+			(type solid)
+			(color 235 161 37 1)
+		)
+		(uuid "7ed1439c-5827-5096-8f33-9d97b137c585")
+	)
+	(polyline
+		(pts
+			(xy 305 133.2) (xy 402 133.2)
+		)
+		(stroke
+			(width 0.65)
+			(type solid)
+			(color 235 161 37 1)
+		)
+		(uuid "9340efd5-c506-530b-aee9-e59f30a7f65d")
+	)
+	(polyline
+		(pts
+			(xy 305 172.2) (xy 402 172.2)
+		)
+		(stroke
+			(width 0.65)
+			(type solid)
+			(color 235 161 37 1)
+		)
+		(uuid "c49df495-0cfe-5310-baa5-ad1bfd4a7a02")
+	)
+	(polyline
+		(pts
+			(xy 305 67.2) (xy 402 67.2)
+		)
+		(stroke
+			(width 0.65)
+			(type solid)
+			(color 235 161 37 1)
+		)
+		(uuid "d3a15933-0991-52f8-ba01-4a1b8646ce97")
+	)
+	(polyline
+		(pts
+			(xy 18 226.2) (xy 293 226.2)
+		)
+		(stroke
+			(width 0.65)
+			(type solid)
+			(color 235 161 37 1)
+		)
+		(uuid "e24f470a-9eef-52e0-88c3-9e7a8767dc88")
+	)
+)

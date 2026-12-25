@@ -1,0 +1,1306 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "94bfcc92-b435-5095-9869-027ab3e32035")
+	(paper "A3")
+	(title_block
+		(title "Functional architecture")
+		(date "${DOSSIER_DATE}")
+		(rev "${REVISION}")
+		(company "${WORKSHOP}")
+		(comment 1 "Electronic design dossier")
+	)
+	(lib_symbols)
+	(rectangle
+		(start 118 223)
+		(end 119.8 246)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type color)
+			(color 0 117 125 1)
+		)
+		(uuid "07e48e22-ae7a-5529-b4df-fba070592ad8")
+	)
+	(polyline
+		(pts
+			(xy 214 83.75) (xy 216 85) (xy 214 86.25)
+		)
+		(stroke
+			(width 0.55)
+			(type solid)
+			(color 235 161 37 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "086d6aed-b8ba-5f3d-b247-fc29adebc38e")
+	)
+	(rectangle
+		(start 310 152)
+		(end 311.8 172)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type color)
+			(color 235 161 37 1)
+		)
+		(uuid "08e303b9-7c20-57c5-abef-73a56e98ea54")
+	)
+	(polyline
+		(pts
+			(xy 311 83.75) (xy 313 85) (xy 311 86.25)
+		)
+		(stroke
+			(width 0.55)
+			(type solid)
+			(color 235 161 37 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "11f03b36-130a-50c8-b3d2-445783165fe9")
+	)
+	(rectangle
+		(start 22 128)
+		(end 23.8 148)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type color)
+			(color 0 117 125 1)
+		)
+		(uuid "1521fe77-c7b6-511f-b1d2-ad1968aa1e95")
+	)
+	(polyline
+		(pts
+			(xy 308 186.75) (xy 310 188) (xy 308 189.25)
+		)
+		(stroke
+			(width 0.55)
+			(type solid)
+			(color 0 117 125 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "16e53edc-5ef4-5c51-90db-b717dd23f9f1")
+	)
+	(rectangle
+		(start 18 18)
+		(end 402 53)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type color)
+			(color 16 35 63 1)
+		)
+		(uuid "173a705d-6aeb-58ad-81b8-8644e8069796")
+	)
+	(rectangle
+		(start 22 128)
+		(end 110 148)
+		(stroke
+			(width 0.35)
+			(type solid)
+			(color 0 117 125 1)
+		)
+		(fill
+			(type color)
+			(color 211 227 244 1)
+		)
+		(uuid "1e3e45bb-15d0-59f3-9886-db4c90c022f1")
+	)
+	(rectangle
+		(start 163 128)
+		(end 257 196)
+		(stroke
+			(width 0.6)
+			(type solid)
+			(color 0 117 125 1)
+		)
+		(fill
+			(type color)
+			(color 16 35 63 1)
+		)
+		(uuid "29f9530f-5bb2-5323-b281-e1f7edf41ee6")
+	)
+	(rectangle
+		(start 216 73)
+		(end 217.8 98)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type color)
+			(color 235 161 37 1)
+		)
+		(uuid "2ac05b71-5108-58fe-b541-56ec6182dc9e")
+	)
+	(rectangle
+		(start 214 223)
+		(end 300 246)
+		(stroke
+			(width 0.35)
+			(type solid)
+			(color 0 117 125 1)
+		)
+		(fill
+			(type color)
+			(color 239 243 247 1)
+		)
+		(uuid "3ff25339-8eb6-5918-8aa4-7314a62de716")
+	)
+	(rectangle
+		(start 22 176)
+		(end 23.8 196)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type color)
+			(color 0 117 125 1)
+		)
+		(uuid "4053f0f2-c957-59c1-abb0-34f1db4c6750")
+	)
+	(polyline
+		(pts
+			(xy 161 186.75) (xy 163 188) (xy 161 189.25)
+		)
+		(stroke
+			(width 0.55)
+			(type solid)
+			(color 0 117 125 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "472fd26b-bba4-540b-a538-c82d6afed0ab")
+	)
+	(rectangle
+		(start 22 73)
+		(end 104 98)
+		(stroke
+			(width 0.35)
+			(type solid)
+			(color 235 161 37 1)
+		)
+		(fill
+			(type color)
+			(color 252 235 198 1)
+		)
+		(uuid "493f6e11-627c-59f1-aabd-fc699987fff5")
+	)
+	(rectangle
+		(start 214 223)
+		(end 215.8 246)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type color)
+			(color 0 117 125 1)
+		)
+		(uuid "537f1316-87db-5567-b717-896cd9473ce5")
+	)
+	(rectangle
+		(start 310 128)
+		(end 398 148)
+		(stroke
+			(width 0.35)
+			(type solid)
+			(color 235 161 37 1)
+		)
+		(fill
+			(type color)
+			(color 252 235 198 1)
+		)
+		(uuid "59aa950a-7c54-5662-898d-2500df5311b4")
+	)
+	(rectangle
+		(start 310 128)
+		(end 311.8 148)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type color)
+			(color 235 161 37 1)
+		)
+		(uuid "5a56395f-243c-5895-b69d-eb6c72fb7cf5")
+	)
+	(polyline
+		(pts
+			(xy 161 138.75) (xy 163 140) (xy 161 141.25)
+		)
+		(stroke
+			(width 0.55)
+			(type solid)
+			(color 0 117 125 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "62f7f547-4064-5234-a3fa-c1b84994c8d4")
+	)
+	(rectangle
+		(start 22 73)
+		(end 23.8 98)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type color)
+			(color 235 161 37 1)
+		)
+		(uuid "6cdfc04f-f016-55b9-8639-0ef7ad7953a9")
+	)
+	(rectangle
+		(start 310 223)
+		(end 311.8 246)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type color)
+			(color 0 117 125 1)
+		)
+		(uuid "6e0e5262-fb51-5c53-a277-5e8f0bdfe2d8")
+	)
+	(rectangle
+		(start 22 223)
+		(end 108 246)
+		(stroke
+			(width 0.35)
+			(type solid)
+			(color 0 117 125 1)
+		)
+		(fill
+			(type color)
+			(color 239 243 247 1)
+		)
+		(uuid "70184c97-6a89-5b48-a8dd-1668ff4a368d")
+	)
+	(rectangle
+		(start 310 176)
+		(end 398 196)
+		(stroke
+			(width 0.35)
+			(type solid)
+			(color 235 161 37 1)
+		)
+		(fill
+			(type color)
+			(color 252 235 198 1)
+		)
+		(uuid "740d4cf2-84fc-5aab-9820-35eded5a827c")
+	)
+	(polyline
+		(pts
+			(xy 308 138.75) (xy 310 140) (xy 308 141.25)
+		)
+		(stroke
+			(width 0.55)
+			(type solid)
+			(color 0 117 125 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "7a571187-0967-5c6c-9f1e-5e38f29ddc19")
+	)
+	(rectangle
+		(start 22 176)
+		(end 110 196)
+		(stroke
+			(width 0.35)
+			(type solid)
+			(color 0 117 125 1)
+		)
+		(fill
+			(type color)
+			(color 211 227 244 1)
+		)
+		(uuid "8647f08e-6b5e-587b-9e52-594acf4842a9")
+	)
+	(rectangle
+		(start 216 73)
+		(end 298 98)
+		(stroke
+			(width 0.35)
+			(type solid)
+			(color 235 161 37 1)
+		)
+		(fill
+			(type color)
+			(color 252 235 198 1)
+		)
+		(uuid "8fba4514-bb3d-5e0f-8c99-a9f700631efd")
+	)
+	(polyline
+		(pts
+			(xy 308 162.75) (xy 310 164) (xy 308 165.25)
+		)
+		(stroke
+			(width 0.55)
+			(type solid)
+			(color 0 117 125 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "9f663c98-7481-5bf8-9217-d689a20bb281")
+	)
+	(rectangle
+		(start 310 152)
+		(end 398 172)
+		(stroke
+			(width 0.35)
+			(type solid)
+			(color 235 161 37 1)
+		)
+		(fill
+			(type color)
+			(color 252 235 198 1)
+		)
+		(uuid "a56e33e9-47bf-58d6-ab07-35b6922915c1")
+	)
+	(rectangle
+		(start 119 73)
+		(end 120.8 98)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type color)
+			(color 235 161 37 1)
+		)
+		(uuid "a80c861b-50db-5879-81ef-4df4d222d7d0")
+	)
+	(rectangle
+		(start 118 223)
+		(end 204 246)
+		(stroke
+			(width 0.35)
+			(type solid)
+			(color 0 117 125 1)
+		)
+		(fill
+			(type color)
+			(color 239 243 247 1)
+		)
+		(uuid "b0c7ab6f-3689-5074-9385-555194924215")
+	)
+	(rectangle
+		(start 18 51.5)
+		(end 402 53)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type color)
+			(color 235 161 37 1)
+		)
+		(uuid "b4162248-d33a-509c-86e9-d83237466175")
+	)
+	(rectangle
+		(start 119 73)
+		(end 201 98)
+		(stroke
+			(width 0.35)
+			(type solid)
+			(color 235 161 37 1)
+		)
+		(fill
+			(type color)
+			(color 252 235 198 1)
+		)
+		(uuid "bd11984e-4302-550b-8b1b-4b25c7758fac")
+	)
+	(rectangle
+		(start 22 223)
+		(end 23.8 246)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type color)
+			(color 0 117 125 1)
+		)
+		(uuid "ce7ddeae-fc7e-5991-91cd-ebb5f4c1968c")
+	)
+	(polyline
+		(pts
+			(xy 117 83.75) (xy 119 85) (xy 117 86.25)
+		)
+		(stroke
+			(width 0.55)
+			(type solid)
+			(color 235 161 37 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "cfbfe5a2-f27d-5090-aa71-1a1df8ebfdf1")
+	)
+	(polyline
+		(pts
+			(xy 354 98) (xy 354 107) (xy 210 107) (xy 210 125)
+		)
+		(stroke
+			(width 0.55)
+			(type solid)
+			(color 235 161 37 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "d3a121cc-7793-57e1-a0b2-2009251ae3bf")
+	)
+	(polyline
+		(pts
+			(xy 208.5 122) (xy 210 125) (xy 211.5 122)
+		)
+		(stroke
+			(width 0.55)
+			(type solid)
+			(color 235 161 37 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "d3f65a20-2478-54f2-8f1e-9b563b64c381")
+	)
+	(rectangle
+		(start 313 73)
+		(end 314.8 98)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type color)
+			(color 235 161 37 1)
+		)
+		(uuid "d7f6c991-255a-583c-9752-0e85f6d42cae")
+	)
+	(rectangle
+		(start 22 152)
+		(end 23.8 172)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type color)
+			(color 0 117 125 1)
+		)
+		(uuid "dcc3d52d-7b6a-56b5-be86-0b8d6930ca35")
+	)
+	(rectangle
+		(start 310 223)
+		(end 396 246)
+		(stroke
+			(width 0.35)
+			(type solid)
+			(color 0 117 125 1)
+		)
+		(fill
+			(type color)
+			(color 239 243 247 1)
+		)
+		(uuid "df246644-cc68-5099-bc20-118524faaa8e")
+	)
+	(rectangle
+		(start 310 176)
+		(end 311.8 196)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type color)
+			(color 235 161 37 1)
+		)
+		(uuid "e105edfd-83d4-57b1-ac40-b51bf0ffbe7e")
+	)
+	(polyline
+		(pts
+			(xy 161 162.75) (xy 163 164) (xy 161 165.25)
+		)
+		(stroke
+			(width 0.55)
+			(type solid)
+			(color 0 117 125 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "e6add086-519f-5d0d-be40-37255e426b8f")
+	)
+	(rectangle
+		(start 18 18)
+		(end 21 53)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type color)
+			(color 0 117 125 1)
+		)
+		(uuid "e8e584d8-b6ee-5fcd-9a9e-d84e76d46577")
+	)
+	(rectangle
+		(start 22 152)
+		(end 110 172)
+		(stroke
+			(width 0.35)
+			(type solid)
+			(color 0 117 125 1)
+		)
+		(fill
+			(type color)
+			(color 211 227 244 1)
+		)
+		(uuid "efcae8ac-4692-5fd9-93ec-73eac60a0755")
+	)
+	(rectangle
+		(start 313 73)
+		(end 395 98)
+		(stroke
+			(width 0.35)
+			(type solid)
+			(color 235 161 37 1)
+		)
+		(fill
+			(type color)
+			(color 252 235 198 1)
+		)
+		(uuid "f5ec5032-45b3-5827-803f-1572c4386015")
+	)
+	(text "Controller power supply"
+		(exclude_from_sim no)
+		(at 240 104 0)
+		(effects
+			(font
+				(size 1.7 1.7)
+				(color 76 99 115 1)
+			)
+			(justify left)
+		)
+		(uuid "09e36464-c728-5049-8456-d69ac77936bb")
+	)
+	(text "To be defined"
+		(exclude_from_sim no)
+		(at 219 239.56 0)
+		(effects
+			(font
+				(size 1.85 1.85)
+				(color 76 99 115 1)
+			)
+			(justify left)
+		)
+		(uuid "0abc07c7-35ee-584e-8613-241c47d0f7fe")
+	)
+	(text "Rails"
+		(exclude_from_sim no)
+		(at 318 82 0)
+		(effects
+			(font
+				(size 2.35 2.35)
+				(bold yes)
+				(color 25 51 73 1)
+			)
+			(justify left)
+		)
+		(uuid "12155094-9009-5e0c-b60e-322a8140660d")
+	)
+	(text "Optional connector"
+		(exclude_from_sim no)
+		(at 27 190.4 0)
+		(effects
+			(font
+				(size 1.85 1.85)
+				(color 76 99 115 1)
+			)
+			(justify left)
+		)
+		(uuid "1537983f-0f72-5891-8f8c-1cbc68177bac")
+	)
+	(text "Programming"
+		(exclude_from_sim no)
+		(at 315 159.2 0)
+		(effects
+			(font
+				(size 2.35 2.35)
+				(bold yes)
+				(color 25 51 73 1)
+			)
+			(justify left)
+		)
+		(uuid "1b64eafd-6ee3-5a60-8044-84a1275d0e4b")
+	)
+	(text "LDO or converter"
+		(exclude_from_sim no)
+		(at 221 91 0)
+		(effects
+			(font
+				(size 1.85 1.85)
+				(color 76 99 115 1)
+			)
+			(justify left)
+		)
+		(uuid "1bacba3b-d2e0-59e9-9698-f473a5f40729")
+	)
+	(text "Source"
+		(exclude_from_sim no)
+		(at 27 82 0)
+		(effects
+			(font
+				(size 2.35 2.35)
+				(bold yes)
+				(color 25 51 73 1)
+			)
+			(justify left)
+		)
+		(uuid "1f37dcbb-9e06-5eab-87b7-8100174b75a7")
+	)
+	(text "Sensors or controls"
+		(exclude_from_sim no)
+		(at 27 142.4 0)
+		(effects
+			(font
+				(size 1.85 1.85)
+				(color 76 99 115 1)
+			)
+			(justify left)
+		)
+		(uuid "238ed3db-f158-5fb0-bc79-e7cc75af56ee")
+	)
+	(text "POWER SUPPLY CHAIN"
+		(exclude_from_sim no)
+		(at 18 64 0)
+		(effects
+			(font
+				(size 2.7 2.7)
+				(bold yes)
+				(color 0 117 125 1)
+			)
+			(justify left)
+		)
+		(uuid "321ca5e7-f7a4-5e47-8fdb-b3cef699925e")
+	)
+	(text "Protection"
+		(exclude_from_sim no)
+		(at 124 82 0)
+		(effects
+			(font
+				(size 2.35 2.35)
+				(bold yes)
+				(color 25 51 73 1)
+			)
+			(justify left)
+		)
+		(uuid "336f7d22-90b5-5289-b179-bc387bbd59ae")
+	)
+	(text "Illustrative block diagram  /  Lines represent flows and do not create electrical connections."
+		(exclude_from_sim no)
+		(at 18 263 0)
+		(effects
+			(font
+				(size 2.1 2.1)
+				(color 76 99 115 1)
+			)
+			(justify left)
+		)
+		(uuid "3a9dce2d-2113-50b2-9cc1-5960267ca93a")
+	)
+	(text "PROCESSING AND INTERFACES"
+		(exclude_from_sim no)
+		(at 18 116 0)
+		(effects
+			(font
+				(size 2.7 2.7)
+				(bold yes)
+				(color 0 117 125 1)
+			)
+			(justify left)
+		)
+		(uuid "3dab22ff-c4be-5ab7-96be-faad752edbb3")
+	)
+	(text "GPIO"
+		(exclude_from_sim no)
+		(at 136 135 0)
+		(effects
+			(font
+				(size 1.85 1.85)
+				(color 76 99 115 1)
+			)
+		)
+		(uuid "42466717-098a-5847-be8a-2877a4e8bdc1")
+	)
+	(text "Voltages to be defined"
+		(exclude_from_sim no)
+		(at 318 91 0)
+		(effects
+			(font
+				(size 1.85 1.85)
+				(color 76 99 115 1)
+			)
+			(justify left)
+		)
+		(uuid "519dc651-ad44-5ead-a48e-46ad6dce6bf9")
+	)
+	(text "I²C"
+		(exclude_from_sim no)
+		(at 136 159 0)
+		(effects
+			(font
+				(size 1.85 1.85)
+				(color 76 99 115 1)
+			)
+		)
+		(uuid "5242cd78-49ee-5858-a894-4da60660b528")
+	)
+	(text "Regulation"
+		(exclude_from_sim no)
+		(at 221 82 0)
+		(effects
+			(font
+				(size 2.35 2.35)
+				(bold yes)
+				(color 25 51 73 1)
+			)
+			(justify left)
+		)
+		(uuid "53ba1b97-19a6-519a-88d1-9bb5060fd007")
+	)
+	(text "GPIO"
+		(exclude_from_sim no)
+		(at 283 183 0)
+		(effects
+			(font
+				(size 1.85 1.85)
+				(color 76 99 115 1)
+			)
+		)
+		(uuid "67bd5c96-7a13-54df-aa12-df98fbbe6017")
+	)
+	(text "Digital sensors"
+		(exclude_from_sim no)
+		(at 27 166.4 0)
+		(effects
+			(font
+				(size 1.85 1.85)
+				(color 76 99 115 1)
+			)
+			(justify left)
+		)
+		(uuid "687c0a0d-e9ac-5782-a5a5-d85bb6cdeabd")
+	)
+	(text "To be defined"
+		(exclude_from_sim no)
+		(at 123 239.56 0)
+		(effects
+			(font
+				(size 1.85 1.85)
+				(color 76 99 115 1)
+			)
+			(justify left)
+		)
+		(uuid "6dabac9f-64a1-5001-bf46-d31667096262")
+	)
+	(text "Functional architecture"
+		(exclude_from_sim no)
+		(at 26 36 0)
+		(effects
+			(font
+				(size 5.4 5.4)
+				(bold yes)
+				(color 255 255 255 1)
+			)
+			(justify left)
+		)
+		(uuid "6f497439-3108-5aa4-9150-bedc644f4199")
+	)
+	(text "SWD"
+		(exclude_from_sim no)
+		(at 283 159 0)
+		(effects
+			(font
+				(size 1.85 1.85)
+				(color 76 99 115 1)
+			)
+		)
+		(uuid "71c855c3-a5cd-51d4-b91e-d4be4bee91af")
+	)
+	(text "Reference: to be defined"
+		(exclude_from_sim no)
+		(at 210 151 0)
+		(effects
+			(font
+				(size 2.25 2.25)
+				(bold yes)
+				(color 255 255 255 1)
+			)
+		)
+		(uuid "7546878d-62f2-5773-b815-52b65bb15e9d")
+	)
+	(text "Connector or battery"
+		(exclude_from_sim no)
+		(at 27 91 0)
+		(effects
+			(font
+				(size 1.85 1.85)
+				(color 76 99 115 1)
+			)
+			(justify left)
+		)
+		(uuid "7bc5f1d6-c773-5e58-b13e-338611b8ef35")
+	)
+	(text "LED, relay or control"
+		(exclude_from_sim no)
+		(at 315 190.4 0)
+		(effects
+			(font
+				(size 1.85 1.85)
+				(color 76 99 115 1)
+			)
+			(justify left)
+		)
+		(uuid "7d28c07f-1507-5420-bcb9-08a398d6bd95")
+	)
+	(text "Bus"
+		(exclude_from_sim no)
+		(at 27 159.2 0)
+		(effects
+			(font
+				(size 2.35 2.35)
+				(bold yes)
+				(color 25 51 73 1)
+			)
+			(justify left)
+		)
+		(uuid "8ed668b8-d57d-5bdc-bf8d-cfe8adb44bb7")
+	)
+	(text "Debug connector"
+		(exclude_from_sim no)
+		(at 315 166.4 0)
+		(effects
+			(font
+				(size 1.85 1.85)
+				(color 76 99 115 1)
+			)
+			(justify left)
+		)
+		(uuid "95716ba3-8ff7-50f2-a431-855d8eaca2c7")
+	)
+	(text "${WORKSHOP}  /  ELECTRONIC DESIGN     •     02"
+		(exclude_from_sim no)
+		(at 26 25 0)
+		(effects
+			(font
+				(size 2.15 2.15)
+				(bold yes)
+				(color 235 161 37 1)
+			)
+			(justify left)
+		)
+		(uuid "9663ce71-e1e1-55e0-b08c-1f70ab935f1a")
+	)
+	(text "Input voltage"
+		(exclude_from_sim no)
+		(at 27 231.28 0)
+		(effects
+			(font
+				(size 2.35 2.35)
+				(bold yes)
+				(color 25 51 73 1)
+			)
+			(justify left)
+		)
+		(uuid "96ccc610-59e0-5a1a-879c-379a23cbc447")
+	)
+	(text "TARGETS TO COMPLETE"
+		(exclude_from_sim no)
+		(at 18 214 0)
+		(effects
+			(font
+				(size 2.7 2.7)
+				(bold yes)
+				(color 0 117 125 1)
+			)
+			(justify left)
+		)
+		(uuid "a87b11f7-4543-55b2-b0c3-8edb695f0d02")
+	)
+	(text "Inputs"
+		(exclude_from_sim no)
+		(at 27 135.2 0)
+		(effects
+			(font
+				(size 2.35 2.35)
+				(bold yes)
+				(color 25 51 73 1)
+			)
+			(justify left)
+		)
+		(uuid "af2e8a5b-0b9b-5a77-b2bf-bb3ab0382e35")
+	)
+	(text "UART"
+		(exclude_from_sim no)
+		(at 136 183 0)
+		(effects
+			(font
+				(size 1.85 1.85)
+				(color 76 99 115 1)
+			)
+		)
+		(uuid "b019610c-5a92-57dd-a79d-dd529bc24b85")
+	)
+	(text "Power and reset"
+		(exclude_from_sim no)
+		(at 210 174 0)
+		(effects
+			(font
+				(size 2.1 2.1)
+				(color 255 255 255 1)
+			)
+		)
+		(uuid "b08795a6-4c74-5e84-ad3d-a79bb641bcdb")
+	)
+	(text "Polarity, overvoltage, ESD"
+		(exclude_from_sim no)
+		(at 124 91 0)
+		(effects
+			(font
+				(size 1.85 1.85)
+				(color 76 99 115 1)
+			)
+			(justify left)
+		)
+		(uuid "b1d99390-a3b2-5464-8c66-a38983d5e80b")
+	)
+	(text "Maximum current"
+		(exclude_from_sim no)
+		(at 123 231.28 0)
+		(effects
+			(font
+				(size 2.35 2.35)
+				(bold yes)
+				(color 25 51 73 1)
+			)
+			(justify left)
+		)
+		(uuid "b25cb201-473a-5c26-8c33-df6bc892cf49")
+	)
+	(text "Concept view  /  Adapt blocks and interfaces to the project"
+		(exclude_from_sim no)
+		(at 26 46 0)
+		(effects
+			(font
+				(size 2.15 2.15)
+				(color 255 255 255 1)
+			)
+			(justify left)
+		)
+		(uuid "b7fe172d-444c-5a5d-bcad-fa2fec50f7f2")
+	)
+	(text "Constraints"
+		(exclude_from_sim no)
+		(at 315 231.28 0)
+		(effects
+			(font
+				(size 2.35 2.35)
+				(bold yes)
+				(color 25 51 73 1)
+			)
+			(justify left)
+		)
+		(uuid "c73fcc0b-2ef4-5ded-8a13-d9ffbeb83e6a")
+	)
+	(text "Bus"
+		(exclude_from_sim no)
+		(at 283 135 0)
+		(effects
+			(font
+				(size 1.85 1.85)
+				(color 76 99 115 1)
+			)
+		)
+		(uuid "c9e040bd-9be5-5066-a4a9-312708b9c871")
+	)
+	(text "Radio or wired link"
+		(exclude_from_sim no)
+		(at 315 142.4 0)
+		(effects
+			(font
+				(size 1.85 1.85)
+				(color 76 99 115 1)
+			)
+			(justify left)
+		)
+		(uuid "cb48ce8f-5177-58b2-8659-5b2c2cdc9c09")
+	)
+	(text "Main function"
+		(exclude_from_sim no)
+		(at 210 185 0)
+		(effects
+			(font
+				(size 2.1 2.1)
+				(color 255 255 255 1)
+			)
+		)
+		(uuid "cdd4aaa5-f1a4-5374-827c-daca7026916c")
+	)
+	(text "To be defined"
+		(exclude_from_sim no)
+		(at 315 239.56 0)
+		(effects
+			(font
+				(size 1.85 1.85)
+				(color 76 99 115 1)
+			)
+			(justify left)
+		)
+		(uuid "ce91e471-e3b8-59f2-85de-9d253f37fe9d")
+	)
+	(text "Outputs"
+		(exclude_from_sim no)
+		(at 315 183.2 0)
+		(effects
+			(font
+				(size 2.35 2.35)
+				(bold yes)
+				(color 25 51 73 1)
+			)
+			(justify left)
+		)
+		(uuid "d48df16e-eb73-580d-96f6-e1fec1b03ed6")
+	)
+	(text "Expansion"
+		(exclude_from_sim no)
+		(at 27 183.2 0)
+		(effects
+			(font
+				(size 2.35 2.35)
+				(bold yes)
+				(color 25 51 73 1)
+			)
+			(justify left)
+		)
+		(uuid "d6b1fbe6-aafe-5b15-b516-a686afd69c5b")
+	)
+	(text "CONTROLLER"
+		(exclude_from_sim no)
+		(at 210 136 0)
+		(effects
+			(font
+				(size 2.8 2.8)
+				(bold yes)
+				(color 235 161 37 1)
+			)
+		)
+		(uuid "ed16b346-0b8e-5277-9b33-1c474994d3a2")
+	)
+	(text "GPIO  /  I²C  /  UART"
+		(exclude_from_sim no)
+		(at 210 162 0)
+		(effects
+			(font
+				(size 2.2 2.2)
+				(color 255 255 255 1)
+			)
+		)
+		(uuid "ef2831af-2326-5c82-813a-c0f639ec7c74")
+	)
+	(text "Communication"
+		(exclude_from_sim no)
+		(at 315 135.2 0)
+		(effects
+			(font
+				(size 2.35 2.35)
+				(bold yes)
+				(color 25 51 73 1)
+			)
+			(justify left)
+		)
+		(uuid "f86ca8b9-ece4-5562-93ce-b7ca51154159")
+	)
+	(text "To be defined"
+		(exclude_from_sim no)
+		(at 27 239.56 0)
+		(effects
+			(font
+				(size 1.85 1.85)
+				(color 76 99 115 1)
+			)
+			(justify left)
+		)
+		(uuid "f9b647ec-5a88-50f5-bda1-3c52ab551757")
+	)
+	(text "Interfaces"
+		(exclude_from_sim no)
+		(at 219 231.28 0)
+		(effects
+			(font
+				(size 2.35 2.35)
+				(bold yes)
+				(color 25 51 73 1)
+			)
+			(justify left)
+		)
+		(uuid "ffceea72-720a-5f3d-acb9-2b692ae9a31c")
+	)
+	(polyline
+		(pts
+			(xy 298 85) (xy 313 85)
+		)
+		(stroke
+			(width 0.55)
+			(type solid)
+			(color 235 161 37 1)
+		)
+		(uuid "02645779-a322-5422-ace9-cea07d3fbdc9")
+	)
+	(polyline
+		(pts
+			(xy 110 188) (xy 163 188)
+		)
+		(stroke
+			(width 0.55)
+			(type solid)
+			(color 0 117 125 1)
+		)
+		(uuid "0890d70b-312e-5479-a578-797e8abc39a6")
+	)
+	(polyline
+		(pts
+			(xy 257 140) (xy 310 140)
+		)
+		(stroke
+			(width 0.55)
+			(type solid)
+			(color 0 117 125 1)
+		)
+		(uuid "098d19b4-3393-5c39-a703-1c4938992b99")
+	)
+	(polyline
+		(pts
+			(xy 257 164) (xy 310 164)
+		)
+		(stroke
+			(width 0.55)
+			(type solid)
+			(color 0 117 125 1)
+		)
+		(uuid "1be2db32-7a10-544d-ab71-bad1a3c40a88")
+	)
+	(polyline
+		(pts
+			(xy 201 85) (xy 216 85)
+		)
+		(stroke
+			(width 0.55)
+			(type solid)
+			(color 235 161 37 1)
+		)
+		(uuid "45f0d3e1-2752-5eb5-852a-2b6f94e5d880")
+	)
+	(polyline
+		(pts
+			(xy 110 140) (xy 163 140)
+		)
+		(stroke
+			(width 0.55)
+			(type solid)
+			(color 0 117 125 1)
+		)
+		(uuid "5a2d0230-1d54-5f9e-8579-d6b5c593748e")
+	)
+	(polyline
+		(pts
+			(xy 104 85) (xy 119 85)
+		)
+		(stroke
+			(width 0.55)
+			(type solid)
+			(color 235 161 37 1)
+		)
+		(uuid "60aa646e-cbdf-5aa6-87f8-b07697a35007")
+	)
+	(polyline
+		(pts
+			(xy 257 188) (xy 310 188)
+		)
+		(stroke
+			(width 0.55)
+			(type solid)
+			(color 0 117 125 1)
+		)
+		(uuid "7804ad8e-dcda-5889-8487-783d786dcf3e")
+	)
+	(polyline
+		(pts
+			(xy 18 217.2) (xy 402 217.2)
+		)
+		(stroke
+			(width 0.65)
+			(type solid)
+			(color 235 161 37 1)
+		)
+		(uuid "8ab5ea98-0f15-5d25-8e97-049b87da8ae9")
+	)
+	(polyline
+		(pts
+			(xy 110 164) (xy 163 164)
+		)
+		(stroke
+			(width 0.55)
+			(type solid)
+			(color 0 117 125 1)
+		)
+		(uuid "8ac1f739-751d-5654-ac98-4b87c5caf1da")
+	)
+	(polyline
+		(pts
+			(xy 18 67.2) (xy 402 67.2)
+		)
+		(stroke
+			(width 0.65)
+			(type solid)
+			(color 235 161 37 1)
+		)
+		(uuid "e505b2b8-87a1-5349-9b78-7b9ffffcec4f")
+	)
+	(polyline
+		(pts
+			(xy 18 119.2) (xy 402 119.2)
+		)
+		(stroke
+			(width 0.65)
+			(type solid)
+			(color 235 161 37 1)
+		)
+		(uuid "e8b40333-ac89-5149-bf33-d7bcf22f415f")
+	)
+)
